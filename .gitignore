@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+payout_system.db
+server.log
+.pytest_cache/
+venv/
+.env
